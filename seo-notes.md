@@ -7,7 +7,7 @@ the Pages build in `_config.yml`.
 
 > OpenMediaVault plugin that makes idle hard disks sleep when they ignore their spindown time (WD Red and others). Never wakes a sleeping disk.
 
-Website field: `https://nader-eloshaiker.github.io/omv-spindown-plugin/`.
+Website field: `https://nader-eloshaiker.github.io/omv-spindown-site/`.
 
 ## Topics
 
@@ -43,6 +43,5 @@ short reply linking the site.
 - Every page shares `images/banner.png` as its link preview image.
 - The home page adds SoftwareApplication structured data
   (`_includes/software-jsonld.html`): free, GPL-3.0, OpenMediaVault 8.
-- Visitor counts: GoatCounter (cookie-free, no consent banner), switched on
-  by `goatcounter:` in `_config.yml`.
+- No visitor counter. Search Console shows search clicks and impressions.
 - The two plugin sites link to each other where it helps a reader.
